@@ -31,6 +31,11 @@ Given an audio recording (this is loosely defined for the time being) of a conve
 
 In general, phrases may overlap with one another in time, but no two phrases from the same speaker should overlap.
 
+### Miss-Classification Rates
+
++ A minimum of 90% accuracy on a cross validation test for MVP.
++ A minimum of 99% accuracy on a cross validation test for production.
+
 ## Anti-vision
 
 Speaker transcription is a largely solved problem. Google Speech and similar API’s provide near perfect speech recognition and transcription; speech recognition is not minutes’ goal, but it will likely leverage some of these tools.
