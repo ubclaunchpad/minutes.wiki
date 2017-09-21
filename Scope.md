@@ -33,8 +33,8 @@ In general, phrases may overlap with one another in time, but no two phrases fro
 
 ### Acceptable Miss-Classification Rates
 
-+ A minimum of 90% accuracy on a cross validation test for MVP.
-+ A minimum of 99% accuracy on a cross validation test for production.
++ A minimum of 90% accuracy on an out of sample cross validation test for MVP.
++ A minimum of 99% accuracy on an out of sample cross validation test for production.
 
 ## Anti-vision
 
