@@ -15,16 +15,16 @@ Example output:
 ```json
 [
     {
-          “speaker”: “Alice”,
-          “start_time”: 148172245,
-          “end_time”: 148172251,
-          “body”: “Hello everyone, thanks for coming in. We have a lot to get through today so let’s get started.”
+          "speaker": "Alice",
+          "start_time": 148172245,
+          "end_time": 148172251,
+          "body": "Hello everyone, thanks for coming in. We have a lot to get through today so let’s get started."
     },
     {
-          “speaker”: “Bob”,
-          “start_time”: 148172251,
-          “end_time”: 148172253,
-          “phrase”: “Happy to be here.”
+          "speaker": "Bob",
+          "start_time": 148172251,
+          "end_time": 148172253,
+          "phrase": "Happy to be here."
     }
 ]
 ```
@@ -34,4 +34,3 @@ In general, phrases may overlap with one another in time, but no two phrases fro
 ## Anti-vision
 
 Speaker transcription is a largely solved problem. Google Speech and similar API’s provide near perfect speech recognition and transcription; speech recognition is not minutes’ goal, but it will likely leverage these tools.
-
