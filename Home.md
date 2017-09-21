@@ -6,7 +6,7 @@ minutes is a standalone API for audio speaker diaratization.
 
 ## 👉 Input
 
-As input, minutes accepts an audio recording of a conversation including `n` speakers.
+As input, minutes accepts an audio recording of a conversation including `n` speakers, and `n` labeled audio samples (one for each speaker).
 
 ## 👈 Output
 
