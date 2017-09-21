@@ -31,7 +31,7 @@ Given an audio recording (this is loosely defined for the time being) of a conve
 
 In general, phrases may overlap with one another in time, but no two phrases from the same speaker should overlap.
 
-### Acceptable Miss-Classification Rates
+### Acceptable Misclassification Rates
 
 + A minimum of 90% accuracy on an out of sample cross validation test for MVP.
 + A minimum of 99% accuracy on an out of sample cross validation test for production.
