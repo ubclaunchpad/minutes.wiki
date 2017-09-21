@@ -24,7 +24,7 @@ Example output:
           "speaker": "Bob",
           "start_time": 148172251,
           "end_time": 148172253,
-          "phrase": "Happy to be here."
+          "body": "Happy to be here."
     }
 ]
 ```
