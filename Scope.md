@@ -38,4 +38,4 @@ In general, phrases may overlap with one another in time, but no two phrases fro
 
 ## Anti-vision
 
-Speaker transcription is a largely solved problem. Google Speech and similar API’s provide near perfect speech recognition and transcription; speech recognition is not minutes’ goal, but it will likely leverage some of these tools.
+Voice-to-text is a largely solved problem. Google Speech and similar API’s provide near perfect speech recognition and transcription; therefore speech recognition is not minutes’ goal, but it will likely leverage some of these tools.
