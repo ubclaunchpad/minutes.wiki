@@ -10,4 +10,4 @@ As input, minutes accepts an audio recording of a conversation including `n` spe
 
 ## 👈 Output
 
-As output, minutes produces a JSON transcription of the conversation. Each phrase `c` in the conversation is keyed by both it's speaker `i` in `0..n-1`, and its timestamp `t`.
+As output, minutes produces a list of phrases from the conversation - each phrase should have the following keys: `speaker`, `start_time`, `end_time` and `body`.
