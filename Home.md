@@ -2,7 +2,7 @@
 
 minutes is a standalone API for audio speaker diaratization. 
 
-> Speaker diarisation (or diarization) process partitioning an input audio stream into homogeneous segments according to the speaker identity" - [Wikipedia](https://en.wikipedia.org/wiki/Speaker_diarisation).
+> Speaker diarisation (or diarization) process partitioning an input audio stream into homogeneous segments according to the speaker identity - [Wikipedia](https://en.wikipedia.org/wiki/Speaker_diarisation).
 
 ## 👉 Input
 
