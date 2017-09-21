@@ -10,7 +10,7 @@ To cluster and recognize different speakers in audio recorded conversations, pro
 
 Given an audio recording (this is loosely defined for the time being) of a conversation with `n` speakers, along with `n` individual voice samples labelled by name (1 sample for each speaker `i` in `0...n-1`), produce a list of phrases from the conversation - each phrase should have the following keys: `speaker`, `start_time`, `end_time` and `body`.
 
-Example output:
+### Example Output
 
 ```json
 [
