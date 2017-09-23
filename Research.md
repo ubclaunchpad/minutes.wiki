@@ -6,4 +6,6 @@
 
 + **[End-to-End Speaker Verification](https://arxiv.org/pdf/1509.08062.pdf)** - Use of i-vectors and d-vectors as inputs to DNN.
 
++ **[Unsupervised Methods for Speaker Diarization](http://ieeexplore.ieee.org/iel7/10376/6565391/06518171.pdf)**. (_Viewable through UBC network_)
+
 + **[Jupyter Audio Basics](http://musicinformationretrieval.com/ipython_audio.html)**.
