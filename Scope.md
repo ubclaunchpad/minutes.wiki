@@ -8,20 +8,20 @@ To cluster and recognize different speakers in audio recorded conversations, pro
 
 ## Minimum Viable Scope
 
-Given an audio recording (this is loosely defined for the time being) of a conversation with `n` speakers, along with `n` individual voice samples labelled by name (1 sample for each speaker `i` in `0...n-1`), produce a list of phrases from the conversation - each phrase should have the following keys: `speaker`, `start_time`, `end_time` and `body`.
+Given an audio recording (this is loosely defined for the time being) of a conversation with `n` speakers, identify which speakers spoke which phrases and produce a list of phrases from the conversation - each phrase should have the following keys: `speaker`, `start_time`, `end_time` and `body`.
 
 ### Example Output
 
 ```json
 [
     {
-          "speaker": "Alice",
+          "speaker": 0,
           "start_time": 148172245,
           "end_time": 148172251,
           "body": "Hello everyone, thanks for coming in. We have a lot to get through today so let’s get started."
     },
     {
-          "speaker": "Bob",
+          "speaker": 1,
           "start_time": 148172251,
           "end_time": 148172253,
           "body": "Happy to be here."
