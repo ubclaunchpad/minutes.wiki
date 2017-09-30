@@ -10,4 +10,4 @@
 
 + **[Jupyter Audio Basics](http://musicinformationretrieval.com/ipython_audio.html)**.
 
-+ **[Speaker Recognition - CSCE 689-604] (http://courses.cs.tamu.edu/rgutier/csce689_s11/l16.pdf)**.
++ **[Speaker Recognition - CSCE 689-604](http://courses.cs.tamu.edu/rgutier/csce689_s11/l16.pdf)**.
