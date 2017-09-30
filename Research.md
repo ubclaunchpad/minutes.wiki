@@ -9,3 +9,5 @@
 + **[Unsupervised Methods for Speaker Diarization](http://ieeexplore.ieee.org/iel7/10376/6565391/06518171.pdf)**. (_Viewable through UBC network_)
 
 + **[Jupyter Audio Basics](http://musicinformationretrieval.com/ipython_audio.html)**.
+
++ **[Speaker Recognition - CSCE 689-604] (http://courses.cs.tamu.edu/rgutier/csce689_s11/l16.pdf)**.
